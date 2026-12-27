@@ -1,0 +1,8 @@
+{"id": "math-01", "category": "reasoning", "prompt": "A train travels 240 km in 3 hours, then 180 km in 2 hours. What is its average speed in km/h over the whole trip? Answer with just the number.", "check": {"type": "exact_number", "expect": 84}}
+{"id": "math-02", "category": "reasoning", "prompt": "If x + y = 17 and x - y = 5, what is x * y? Answer with just the number.", "check": {"type": "exact_number", "expect": 66}}
+{"id": "code-01", "category": "code", "prompt": "Write a Python function `is_palindrome(s)` that returns True if s reads the same forwards and backwards ignoring case and non-alphanumeric characters. Output only the code.", "check": {"type": "contains_all", "expect": ["def is_palindrome", "return"]}}
+{"id": "code-02", "category": "code", "prompt": "In Rust, write a function `fn sum_even(v: &[i32]) -> i32` that sums only even numbers. Output only the code.", "check": {"type": "contains_all", "expect": ["fn sum_even", "i32"]}}
+{"id": "zh-01", "category": "chinese", "prompt": "用一句话解释什么是光合作用，必须包含“二氧化碳”和“氧气”两个词。", "check": {"type": "contains_all", "expect": ["二氧化碳", "氧气"]}}
+{"id": "zh-02", "category": "chinese", "prompt": "“画蛇添足”这个成语的意思是什么？用不超过30个字回答，必须包含“多余”一词。", "check": {"type": "contains", "expect": "多余"}}
+{"id": "logic-01", "category": "reasoning", "prompt": "All roses are flowers. Some flowers fade quickly. Can we conclude that some roses fade quickly? Answer yes or no, then one sentence why.", "check": {"type": "regex", "expect": "(?i)^\\s*no\\b"}}
+{"id": "extract-01", "category": "extraction", "prompt": "Extract the city and year from: 'The conference was held in Lisbon in 2024 with 300 attendees.' Reply as JSON with keys city and year only.", "check": {"type": "contains_all", "expect": ["Lisbon", "2024"]}}
